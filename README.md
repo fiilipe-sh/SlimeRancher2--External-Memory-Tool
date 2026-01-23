@@ -1,4 +1,10 @@
-#Slime Rancher 2 - External Memory Tool (C++)
+# Slime Rancher 2 - External Memory Tool (C++)
+<img width="563" height="417" alt="Captura de tela 2026-01-22 205226" src="https://github.com/user-attachments/assets/fa73030d-c9af-4ad6-bef8-b8d0795cae3a" />
+
+
+
+
+
 Este é um projeto educacional demonstrando como realizar a manipulação de memória externa em um processo Windows de 64 bits utilizando a API do Windows.
 
 🚀 Funcionalidades
